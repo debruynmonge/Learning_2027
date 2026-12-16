@@ -1,0 +1,7 @@
+{
+    "What are the subsets that compose SystemVerilog?":
+     ["Systemverilog for Design",
+     "Systemverilog for Verification",
+     "-SVA: Systemverilog Assertion",
+     "-Functional Coverage"]
+}
